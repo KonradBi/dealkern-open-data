@@ -18,8 +18,10 @@ dimension: Merkmalsgruppe. kategorie: Merkmalsausprägung. anzahl: Zahl der Prof
 
 ## Quelle und Lizenz
 
-Quelle: https://dealkern.com/daten/investorenmarkt-2026.csv
-Kontext: https://dealkern.com/marktreport-2026
-Herausgeber: DealKern-Redaktion, Creststone Advisory LLC. Kommerzieller Anbieter; kein Peer Review.
+Quelle: https://konradbi.github.io/dealkern-open-data/data/investorenmarkt-dach-2026.csv
+
+[Aktueller Marktreport von Ankaufsatlas](https://ankaufsatlas.de/marktreport-2026) mit 2.250 Profilen. Die archivierte Ausgabe mit 2.693 Profilen erschien unter dem früheren Namen DealKern.
+
+Ursprünglicher Herausgeber: DealKern-Redaktion, Creststone Advisory LLC. Kommerzieller Anbieter; kein Peer Review.
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Zitation: DealKern-Redaktion (2026): Öffentlich kommunizierte Ankaufsprofile in DACH. Deskriptive Bestandsauswertung Oktober 2026, Version 1.0.

@@ -1,4 +1,4 @@
-# DealKern: offene Ankaufsprofil-Daten
+# Offene Ankaufsprofildaten von [Ankaufsatlas](https://ankaufsatlas.de/)
 
 85 Aggregatzeilen zu einem Bestand von 2.693 öffentlich kommunizierten Ankaufsprofilen in DACH, Erhebungsstand Oktober 2026. Dazu ein deskriptiver Datenbericht und ein lokaler Anschreiben-Helfer für Makler.
 
@@ -16,10 +16,12 @@ Die Erweiterung ist separat als Installationspaket vorbereitet. Diese Website is
 
 ## Herkunft und Lizenzen
 
-Website: https://dealkern.com
-Quelle: https://dealkern.com/daten/investorenmarkt-2026.csv
-Kontext: https://dealkern.com/marktreport-2026
-Herausgeber: DealKern-Redaktion, Creststone Advisory LLC, kommerzieller Anbieter.
+Website: https://ankaufsatlas.de
+Quelle: https://konradbi.github.io/dealkern-open-data/data/investorenmarkt-dach-2026.csv
+
+[Aktueller Marktreport von Ankaufsatlas](https://ankaufsatlas.de/marktreport-2026) mit 2.250 Profilen. Die archivierte Ausgabe mit 2.693 Profilen erschien unter dem früheren Namen DealKern.
+
+Ursprünglicher Herausgeber: DealKern-Redaktion, Creststone Advisory LLC, kommerzieller Anbieter.
 Datenbericht und Aggregatdaten: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Code: MIT, siehe LICENSE-CODE.
 Veröffentlichung ohne Peer Review. Kein Versprechen bestimmter Rankings oder KI-Zitate.

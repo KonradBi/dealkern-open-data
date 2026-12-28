@@ -3,10 +3,11 @@
   "publisher": "DealKern, eine Marke der Creststone Advisory LLC",
   "publication_date": "2026-11-03",
   "data_reference_period": "Oktober 2026, laut DealKern-Erhebungsstand",
-  "source_url": "https://dealkern.com/daten/investorenmarkt-2026.csv",
-  "source_report": "https://dealkern.com/marktreport-2026",
+  "source_url": "https://konradbi.github.io/dealkern-open-data/data/investorenmarkt-dach-2026.csv",
+  "source_report": "https://konradbi.github.io/dealkern-open-data/data/ankaufsprofile-dach-2026-datenbericht.pdf",
   "license": "CC-BY-4.0",
-  "source_sha256": "51b239930c4a7b03d8375c07a4c2038b0b3003e88efc4121b835d1c3007466b2",
+  "source_sha256": "14cf5caf588518181997bc7e7ac487a940df8ec199b6b0ca154f75abd3ee650b",
+  "original_source_sha256": "51b239930c4a7b03d8375c07a4c2038b0b3003e88efc4121b835d1c3007466b2",
   "total_profiles": 2693,
   "rows": [
     {
